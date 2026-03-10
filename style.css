@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ }
+ h2{
+    margin-bottom: 20px;
+     color: #440707;
+      padding: 10px;
+      border-radius: 30px;
+      text-align: center;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 1.9em;
+ }
+ .ticket-info {
+    background: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    width: 70%;
+ }
+ input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+ }
+ button {
+    width: 100%;
+    padding: 13px;
+    background-color: #440707;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+    button:hover {
+        background-color: #f7f9fa;
+        transition: 0.5s;
+        transform: translateY(-5px);
+        color: #440707;
+    }
+    h3 {
+      text-align: center;
+      margin-top: 20px;
+      color: whitesmoke;
+    }
+    a {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      color: #440707;
+      text-decoration: none;
+      font-weight: bold;
+    }
